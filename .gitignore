@@ -1,0 +1,23 @@
+# Virtual Environments
+venv/
+.venv/
+env/
+.env_python/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDEs
+.vscode/
+.idea/
+
+# Solutions
+**/Solution.py
+**/Solution*.py
+
+# Logs
+LOG.md
+
